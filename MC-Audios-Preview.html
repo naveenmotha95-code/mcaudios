@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MC Audios Manugur | Car Audio Installation &amp; Audio Equipment Repairs</title>
+<meta name="description" content="Discover MC Audios in Manugur for car audio installation, home theatre repairs, amplifier servicing and professional audio equipment repairs.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#D4AF37;--champ:#F5D58A;--silver:#C0C0C0;--mut:#A1A1AA;--bg:#080808;--bg2:#121212}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;background:var(--bg);color:#fff;overflow-x:hidden}
+::selection{background:rgba(212,175,55,.35)}
+::-webkit-scrollbar{width:9px}::-webkit-scrollbar-track{background:#080808}::-webkit-scrollbar-thumb{background:linear-gradient(#D4AF37,#F5D58A);border-radius:99px}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,.disp{font-family:'Space Grotesk','Manrope',sans-serif}
+.wrap{max-width:1240px;margin:0 auto;padding:0 22px}
+.gold{background:linear-gradient(120deg,#8a6d1f,#F5D58A 45%,#D4AF37 70%,#F5D58A);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 30px;font-family:'Space Grotesk';font-weight:700;font-size:15px;letter-spacing:.02em;transition:.35s;cursor:pointer;border:0}
+.btn-gold{background:linear-gradient(90deg,#F5D58A,#D4AF37,#F5D58A);color:#000;background-size:200% 100%}
+.btn-gold:hover{background-position:100% 0;transform:translateY(-2px);box-shadow:0 0 34px rgba(212,175,55,.5)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.28)}
+.btn-ghost:hover{border-color:rgba(245,213,138,.7);background:rgba(255,255,255,.05)}
+.kicker{color:var(--gold);letter-spacing:.34em;font-size:11px;font-weight:800;text-transform:uppercase}
+.rule{width:76px;height:2px;background:linear-gradient(90deg,var(--gold),var(--champ));margin:22px 0}
+.eq{display:flex;align-items:flex-end;gap:3px}
+.eq span{width:3px;border-radius:99px;background:linear-gradient(to top,var(--gold),var(--champ));animation:eqA 1s ease-in-out infinite alternate}
+@keyframes eqA{from{transform:scaleY(.35)}to{transform:scaleY(1)}}
+/* NAV */
+nav{position:fixed;inset:0 0 auto 0;z-index:100;transition:.4s;padding:20px 0}
+nav.solid{background:rgba(0,0,0,.92);backdrop-filter:blur(16px);border-bottom:1px solid rgba(212,175,55,.22);padding:12px 0}
+.navin{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo .name{font-family:'Space Grotesk';font-weight:700;font-size:22px;line-height:1}
+.logo .name em{font-style:italic;color:var(--champ)}
+.logo .name b{background:linear-gradient(#fff,#9a9aa3);-webkit-background-clip:text;background-clip:text;color:transparent}
+.logo small{display:block;letter-spacing:.5em;font-size:8px;color:var(--gold);margin-top:4px;font-weight:700}
+.links{display:flex;align-items:center;gap:28px;font-size:14px}
+.links a{color:#d4d4d8}.links a:hover{color:var(--champ)}
+.links .btn{padding:11px 22px;font-size:13px}
+.burger{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+.mmenu{display:none;background:#000;border-top:1px solid rgba(255,255,255,.1);padding:22px;flex-direction:column;gap:16px}
+.mmenu.open{display:flex}
+@media(max-width:1023px){.links{display:none}.burger{display:block}}
+/* HERO */
+.hero{min-height:100vh;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero .bg{position:absolute;inset:-6%;background:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=2400&q=80&auto=format&fit=crop') center/cover;opacity:.55;animation:heroZoom 9s ease-out forwards}
+@keyframes heroZoom{from{transform:scale(1.16)}to{transform:scale(1.02)}}
+.hero .shade{position:absolute;inset:0;background:linear-gradient(to bottom,rgba(0,0,0,.82),rgba(0,0,0,.35) 45%,#080808 98%),radial-gradient(ellipse at center,transparent 25%,rgba(0,0,0,.75))}
+.hero .content{position:relative;z-index:2;padding:130px 22px 120px;max-width:980px}
+.hero h1{font-size:clamp(44px,9vw,118px);font-weight:700;line-height:.98;letter-spacing:-.02em;margin:18px 0 24px;animation:rise 1.3s cubic-bezier(.16,1,.3,1) .25s both}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+.hero p.sub{color:#c9c9cf;font-size:clamp(16px,2vw,20px);line-height:1.6;max-width:640px;margin:0 auto}
+.hero .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:36px}
+.hero .tag{color:rgba(245,213,138,.85);font-style:italic;margin-top:26px}
+.hero .eqbar{position:absolute;left:50%;transform:translateX(-50%);bottom:34px;display:flex;align-items:flex-end;gap:3px;height:52px;z-index:2}
+.scrollhint{position:absolute;bottom:100px;left:50%;transform:translateX(-50%);font-size:10px;letter-spacing:.35em;color:var(--mut);z-index:2}
+/* SECTIONS */
+section{padding:100px 0}
+.sec-head{text-align:center;max-width:760px;margin:0 auto 64px}
+.sec-head h2{font-size:clamp(32px,5vw,58px);line-height:1.08;margin-top:14px}
+.sec-head p{color:var(--mut);margin-top:16px;line-height:1.7}
+/* INTRO */
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.intro img{width:100%;height:520px;object-fit:cover;border:1px solid rgba(255,255,255,.12)}
+.val{display:flex;gap:18px;margin-top:26px}
+.val .ic{width:56px;height:56px;flex:0 0 56px;border:1px solid rgba(212,175,55,.45);display:grid;place-items:center;font-size:24px;color:var(--champ);transition:.4s}
+.val:hover .ic{background:rgba(212,175,55,.12);transform:rotate(6deg)}
+.val h3{font-size:18px}.val p{color:var(--mut);font-size:14px;margin-top:4px;line-height:1.6}
+@media(max-width:900px){.intro{grid-template-columns:1fr}}
+/* SERVICES */
+#services{background:#0c0c0c}
+.svc{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-bottom:120px}
+.svc:last-child{margin-bottom:0}
+.svc.flip .text{order:2}.svc.flip .imgbox{order:1}
+.imgbox{position:relative;overflow:hidden}
+.imgbox img{width:100%;height:500px;object-fit:cover;display:block;transition:transform 1.2s cubic-bezier(.16,1,.3,1)}
+.imgbox:hover img{transform:scale(1.07)}
+.imgbox:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),transparent 55%)}
+.num{position:absolute;top:-8px;left:16px;z-index:2;font-family:'Space Grotesk';font-size:104px;font-weight:700;color:transparent;-webkit-text-stroke:1px rgba(245,213,138,.4)}
+.svc h3{font-size:clamp(28px,4vw,44px);line-height:1.12;margin:14px 0 16px}
+.svc .desc{color:var(--mut);line-height:1.75;font-size:16px}
+.svc ul{list-style:none;margin:24px 0 32px;display:grid;gap:12px}
+.svc li{display:flex;gap:12px;align-items:center;color:#dcdce0}
+.svc li i{width:24px;height:24px;flex:0 0 24px;border:1px solid rgba(212,175,55,.55);display:grid;place-items:center;color:var(--champ);font-style:normal;font-size:13px}
+.svc .row{display:flex;gap:12px;flex-wrap:wrap}
+.btn-wa{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.22)}
+.btn-wa:hover{border-color:#25D366;background:rgba(37,211,102,.1)}
+@media(max-width:900px){.svc{grid-template-columns:1fr}.svc.flip .text{order:1}.svc.flip .imgbox{order:2}.imgbox img{height:340px}}
+/* SOUND */
+#sound{background:#000;text-align:center;position:relative;overflow:hidden}
+#sound:before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(212,175,55,.09),transparent 60%)}
+.speakerWrap{position:relative;width:280px;height:280px;margin:44px auto 10px;display:grid;place-items:center}
+.ring{position:absolute;width:170px;height:170px;border-radius:50%;border:1px solid rgba(212,175,55,.5);animation:ringA 2.4s ease-out infinite}
+@keyframes ringA{from{transform:scale(.6);opacity:.8}to{transform:scale(2);opacity:0}}
+.spk{width:176px;height:176px;border-radius:50%;background:radial-gradient(circle at 35% 30%,#2c2c30,#050505 65%);border:2px solid rgba(212,175,55,.65);display:grid;place-items:center;font-size:64px;box-shadow:0 0 60px rgba(212,175,55,.25);animation:pulseS 1.6s ease-in-out infinite}
+@keyframes pulseS{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+#eqDemo{display:flex;align-items:flex-end;justify-content:center;gap:5px;height:130px;margin-top:26px}
+#eqDemo span{width:14px;border-radius:99px 99px 0 0;background:linear-gradient(to top,var(--gold),var(--champ),#fff);transition:height .5s cubic-bezier(.34,1.56,.64,1)}
+.modebtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+.modebtn{padding:13px 28px;font-family:'Space Grotesk';font-weight:700;background:transparent;color:#d4d4d8;border:1px solid rgba(255,255,255,.2);cursor:pointer;transition:.3s}
+.modebtn.on{background:linear-gradient(90deg,var(--champ),var(--gold));color:#000;border-color:transparent;box-shadow:0 0 24px rgba(212,175,55,.45)}
+#modeDesc{color:#dcdce0;margin-top:18px;min-height:24px}
+/* PORTFOLIO */
+#work{background:#0c0c0c}
+.filters{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:42px}
+.fbtn{padding:10px 20px;font-size:13px;font-family:'Space Grotesk';font-weight:600;background:transparent;color:#a1a1aa;border:1px solid rgba(255,255,255,.16);cursor:pointer;transition:.3s}
+.fbtn.on{background:linear-gradient(90deg,var(--champ),var(--gold));color:#000;border-color:transparent}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{position:relative;overflow:hidden;border:1px solid rgba(255,255,255,.1);cursor:pointer;background:#000}
+.card img{width:100%;height:280px;object-fit:cover;display:block;transition:transform .8s}
+.card:hover img{transform:scale(1.1)}
+.card .cap{position:absolute;inset:auto 0 0 0;padding:52px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.94))}
+.card .cat{font-size:10px;letter-spacing:.25em;color:var(--champ);text-transform:uppercase}
+.card h3{font-size:19px;margin:5px 0 4px}.card p{color:#9d9da6;font-size:13px}
+.badge{position:absolute;top:14px;right:14px;background:rgba(0,0,0,.75);border:1px solid rgba(212,175,55,.55);color:var(--champ);font-size:9px;letter-spacing:.2em;padding:6px 10px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:560px){.grid{grid-template-columns:1fr}}
+/* LIGHTBOX */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.96);z-index:300;display:none;align-items:center;justify-content:center;padding:20px}
+.lb.open{display:flex}
+.lb img{max-width:min(920px,100%);max-height:68vh;object-fit:contain}
+.lb .x{position:absolute;top:18px;right:22px;font-size:34px;background:none;border:0;color:#fff;cursor:pointer}
+.lb .navb{position:absolute;top:50%;transform:translateY(-50%);background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.5);color:var(--champ);width:48px;height:48px;border-radius:50%;font-size:22px;cursor:pointer}
+.lbinfo{max-width:920px;margin-top:16px}
+/* BOOKING */
+#booking{background:#000}
+.formbox{max-width:860px;margin:0 auto;border:1px solid rgba(255,255,255,.12);background:rgba(18,18,18,.9);padding:clamp(22px,4vw,44px)}
+.fgrid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.fgrid .full{grid-column:1/-1}
+label{display:block;font-size:13px;font-weight:600;color:var(--champ);margin-bottom:8px}
+input,select,textarea{width:100%;padding:15px 16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.12);color:#fff;font-family:inherit;font-size:15px;outline:none;transition:.3s}
+input:focus,select:focus,textarea:focus{border-color:rgba(212,175,55,.65);background:rgba(255,255,255,.08)}
+select option{background:#121212}
+.err{color:#f87171;font-size:12px;margin-top:6px;display:none}
+input.bad{border-color:#f87171}
+@media(max-width:640px){.fgrid{grid-template-columns:1fr}}
+.success{display:none;text-align:center;padding:20px 6px}
+.success.show{display:block}
+.success .rid{font-family:'Space Grotesk';font-size:26px;font-weight:700;color:var(--champ);letter-spacing:.06em;margin:8px 0 14px}
+/* WHY */
+.why{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.why .w{border:1px solid rgba(255,255,255,.1);background:#101010;padding:30px;transition:.4s}
+.why .w:hover{border-color:rgba(212,175,55,.55);transform:translateY(-6px)}
+.why .wic{font-size:34px;color:var(--champ);margin-bottom:16px}
+.why h3{font-size:18px;margin-bottom:8px}.why p{color:var(--mut);font-size:14px;line-height:1.65}
+@media(max-width:900px){.why{grid-template-columns:1fr 1fr}}@media(max-width:560px){.why{grid-template-columns:1fr}}
+/* FAQ */
+#faq{background:#0c0c0c}
+.faqbox{max-width:820px;margin:0 auto;display:grid;gap:12px}
+.q{border:1px solid rgba(255,255,255,.12);background:#121212}
+.q button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;background:none;border:0;color:#e4e4e7;font-size:16px;font-weight:600;cursor:pointer;text-align:left;font-family:inherit}
+.q button span:last-child{color:var(--champ);transition:.35s;font-size:20px}
+.q.open button span:last-child{transform:rotate(180deg)}
+.q .a{max-height:0;overflow:hidden;transition:max-height .45s ease}
+.q .a p{padding:0 22px 20px;color:var(--mut);line-height:1.7;font-size:14px}
+/* CONTACT */
+.contact{display:grid;grid-template-columns:1fr 1.15fr;gap:56px}
+.citem{display:flex;gap:16px;margin-top:22px}
+.citem .ic{width:50px;height:50px;flex:0 0 50px;border:1px solid rgba(212,175,55,.45);display:grid;place-items:center;color:var(--champ);font-size:20px}
+.citem h3{font-size:17px}.citem p{color:var(--mut);font-size:14px;margin-top:3px}
+.map{border:1px solid rgba(255,255,255,.12);min-height:420px;background:linear-gradient(160deg,#141414,#0a0a0a);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;text-align:center;padding:30px}
+@media(max-width:900px){.contact{grid-template-columns:1fr}}
+/* FOOTER */
+footer{background:#000;border-top:1px solid rgba(255,255,255,.1);padding:64px 0 110px}
+.fgrid2{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:44px;padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.1)}
+footer h4{font-family:'Space Grotesk';margin-bottom:18px}
+footer li{list-style:none;margin-bottom:11px}footer li a{color:#9d9da6;font-size:14px}footer li a:hover{color:var(--champ)}
+.fbot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;padding-top:30px;color:#71717a;font-size:13px}
+.fbot a{color:var(--champ);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:900px){.fgrid2{grid-template-columns:1fr 1fr}}@media(max-width:520px){.fgrid2{grid-template-columns:1fr}}
+/* FLOATS */
+.wa-float{position:fixed;right:18px;bottom:92px;z-index:200;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 28px rgba(37,211,102,.45);animation:bob 2.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(min-width:1024px){.wa-float{bottom:26px}footer{padding-bottom:40px}}
+.mnav{display:none;position:fixed;left:0;right:0;bottom:0;z-index:250;background:rgba(0,0,0,.9);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.12);padding:8px 6px calc(8px + env(safe-area-inset-bottom))}
+.mnav div{display:grid;grid-template-columns:repeat(4,1fr)}
+.mnav a{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:10px;font-family:'Space Grotesk';font-weight:600;color:#a1a1aa;padding:6px 0}
+.mnav a.mid{color:var(--champ)}
+.mnav a i{font-style:normal;font-size:20px}
+@media(max-width:1023px){.mnav{display:block}}
+.reveal{opacity:0;transform:translateY(42px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1)}
+.reveal.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- Config: set your real number. India format with country code, no + -->
+<script>window.MC_WHATSAPP='919999999999';window.MC_PHONE='+91-XXXXXXXXXX';</script>
+
+<nav id="topnav">
+  <div class="wrap navin">
+    <a class="logo" href="#top">
+      <span class="eq" style="height:24px"></span>
+      <span><span class="name"><em>MC</em> <b>AUDIOS</b></span><small>MANUGUR</small></span>
+    </a>
+    <div class="links">
+      <a href="#top">Home</a><a href="#services">Our Services</a><a href="#work">Our Work</a>
+      <a href="#about">About Us</a><a href="#booking">Book a Service</a><a href="#contact">Contact Us</a>
+      <a class="btn btn-gold" href="#booking">Get a Quote</a>
+    </div>
+    <button class="burger" onclick="document.getElementById('mmenu').classList.toggle('open')" aria-label="Menu">☰</button>
+  </div>
+  <div class="mmenu" id="mmenu">
+    <a href="#top">Home</a><a href="#services">Our Services</a><a href="#work">Our Work</a>
+    <a href="#about">About Us</a><a href="#booking">Book a Service</a><a href="#contact">Contact Us</a><a href="#track">Track Your Service</a>
+    <a class="btn btn-gold" href="#booking" style="justify-content:center">Get a Quote</a>
+  </div>
+</nav>
+
+<header class="hero" id="top">
+  <div class="bg"></div><div class="shade"></div>
+  <div class="content">
+    <div class="eq" style="height:30px;justify-content:center;margin-bottom:8px"></div>
+    <p class="kicker">MC Audios · Manugur, Telangana</p>
+    <h1>DON’T JUST HEAR IT.<br><span class="gold">FEEL IT.</span></h1>
+    <p class="sub">Premium car audio installations, home theatre repairs and professional audio equipment servicing in Manugur.</p>
+    <div class="cta">
+      <a class="btn btn-gold" href="#booking">Book a Service →</a>
+      <a class="btn btn-ghost" href="#services">Explore Our Services</a>
+    </div>
+    <p class="tag">Feel the Sound… Live the Experience…</p>
+  </div>
+  <div class="scrollhint">SCROLL</div>
+  <div class="eqbar" id="heroEq"></div>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="wrap intro">
+    <div class="reveal" style="position:relative">
+      <img src="https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1400&q=80&auto=format&fit=crop" alt="Premium speaker">
+      <div style="position:absolute;left:18px;right:18px;bottom:18px;background:rgba(0,0,0,.55);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);padding:16px">
+        <div class="eq" id="introEq" style="height:52px"></div>
+      </div>
+    </div>
+    <div class="reveal">
+      <p class="kicker">About MC Audios</p>
+      <h2 style="font-size:clamp(32px,4.5vw,52px);line-height:1.1;margin-top:14px">Where Sound <span class="gold">Meets Expertise.</span></h2>
+      <div class="rule"></div>
+      <p style="color:var(--mut);font-size:17px;line-height:1.8">At MC Audios, we help you experience the true potential of your audio equipment. From upgrading your vehicle’s sound system to restoring your favourite home theatre and amplifier, we focus on quality workmanship and customer satisfaction.</p>
+      <div class="val"><div class="ic">🛡️</div><div><h3>Expert Service</h3><p>Skilled diagnosis and careful handling of every unit entrusted to us.</p></div></div>
+      <div class="val"><div class="ic">⚙️</div><div><h3>Quality Work</h3><p>Clean wiring, precise installation and repairs done the right way.</p></div></div>
+      <div class="val"><div class="ic">🤝</div><div><h3>Customer Satisfaction</h3><p>Your sound, your vehicle, your home — treated with complete care.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker">Our Services</p><h2>Everything Your Sound <span class="gold">System Needs.</span></h2><div class="rule" style="margin:22px auto 0"></div></div>
+    <div id="svcList"></div>
+  </div>
+</section>
+
+<!-- SOUND EXPERIENCE -->
+<section id="sound">
+  <div class="wrap" style="position:relative">
+    <p class="kicker">Interactive Demonstration</p>
+    <h2 style="font-size:clamp(32px,5vw,56px);margin-top:14px">Experience the <span class="gold">Power of Sound.</span></h2>
+    <p style="color:var(--mut);margin-top:12px">Select a mode to see how different sound profiles come alive. <span style="color:#52525b">(Visual demonstration only.)</span></p>
+    <div class="speakerWrap">
+      <span class="ring"></span><span class="ring" style="animation-delay:.7s"></span><span class="ring" style="animation-delay:1.4s"></span>
+      <div class="spk">🔊</div>
+    </div>
+    <div id="eqDemo"></div>
+    <p id="modeDesc"></p>
+    <div class="modebtns" id="modeBtns"></div>
+  </div>
+</section>
+
+<!-- PORTFOLIO -->
+<section id="work">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker">Our Work</p><h2>Crafted with <span class="gold">Precision.</span></h2>
+    <p>A showcase of installations and repairs. Images marked “Placeholder” will be replaced with real project photographs.</p></div>
+    <div class="filters" id="filters"></div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker">Book a Service</p><h2>Let’s Get Your <span class="gold">Sound Back.</span></h2>
+    <p>Tell us what you need. Submitting a request does <b style="color:#e4e4e7">not</b> confirm an appointment until the business owner approves it.</p></div>
+    <div class="formbox reveal">
+      <form id="bookForm" novalidate>
+        <div class="fgrid">
+          <div><label>Customer Name *</label><input id="f_name" placeholder="Your full name"><div class="err" id="e_name">Please enter your name</div></div>
+          <div><label>Required Service *</label><select id="f_svc"><option value="">Select a service</option><option>Vehicle Audio Installation</option><option>Audio Equipment Repair</option><option>Home Theatre Repair</option><option>Amplifier Repair</option><option>Auto Deck Repair</option><option>Other Audio Services</option></select><div class="err" id="e_svc">Please select a service</div></div>
+          <div><label>Mobile Number *</label><input id="f_mob" placeholder="10-digit mobile number" inputmode="tel" maxlength="10"><div class="err" id="e_mob">Enter a valid 10-digit mobile number</div></div>
+          <div><label>WhatsApp Number *</label><input id="f_wa" placeholder="10-digit WhatsApp number" inputmode="tel" maxlength="10"><div class="err" id="e_wa">Enter a valid 10-digit WhatsApp number</div></div>
+          <div><label>Equipment Brand</label><input id="f_brand" placeholder="e.g. Pioneer, Sony, JBL…"></div>
+          <div><label>Equipment Model</label><input id="f_model" placeholder="Model number if known"></div>
+          <div><label>Vehicle Make &amp; Model (if applicable)</label><input id="f_vehicle" placeholder="e.g. Hyundai Creta 2021"></div>
+          <div><label>Preferred Service Date</label><input id="f_date" type="date" style="color-scheme:dark"></div>
+          <div class="full"><label>Describe the Issue</label><textarea id="f_desc" rows="4" placeholder="What problem are you facing? e.g. No sound from left speaker, display not turning on…" style="resize:vertical"></textarea></div>
+          <div class="full"><label>Equipment Photo (optional)</label><input id="f_photo" type="file" accept="image/*"></div>
+        </div>
+        <button class="btn btn-gold" type="submit" id="submitBtn" style="width:100%;justify-content:center;margin-top:26px">📅&nbsp; Submit Service Request</button>
+        <p style="text-align:center;color:#52525b;font-size:12px;margin-top:14px">We’ll review your request and contact you on WhatsApp / mobile to confirm. No advance payment is taken through this form.</p>
+      </form>
+      <div class="success" id="success">
+        <div style="font-size:56px">✅</div>
+        <h3 style="font-size:28px;margin-top:8px">Request Received!</h3>
+        <p style="color:var(--mut);margin-top:8px">Your service request ID is</p>
+        <div class="rid" id="ridOut"></div>
+        <p style="color:#71717a;font-size:13px;max-width:460px;margin:0 auto;line-height:1.7">Please save this ID to track your service. MC Audios will contact you to confirm. This submission does not confirm an appointment until approved.</p>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:26px">
+          <a class="btn btn-gold" id="waConfirm" target="_blank" rel="noopener">Confirm on WhatsApp</a>
+          <a class="btn btn-ghost" href="#track" onclick="prefillTrack()">Track Your Service</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRACK -->
+<section id="track" style="background:#0c0c0c;padding:80px 0">
+  <div class="wrap" style="max-width:760px">
+    <div class="sec-head" style="margin-bottom:36px"><p class="kicker">Track Your Service</p><h2 style="font-size:clamp(28px,4vw,44px)">Check Your <span class="gold">Repair Status</span></h2></div>
+    <div style="border:1px solid rgba(255,255,255,.12);background:#121212;padding:28px">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px" id="trackForm">
+        <div><label>Service Request ID</label><input id="t_id" placeholder="e.g. MC-2026-1234-AB12"></div>
+        <div><label>Mobile Number</label><input id="t_mob" placeholder="10-digit mobile number" maxlength="10"></div>
+      </div>
+      <button class="btn btn-gold" style="width:100%;justify-content:center;margin-top:20px" onclick="doTrack()">Check Status</button>
+      <div id="trackOut" style="margin-top:22px"></div>
+      <p style="color:#52525b;font-size:12px;margin-top:14px;text-align:center">Preview demo: status is stored in this browser after submitting the form above. The full React + Supabase version stores it securely in the database.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section>
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker">Why Choose Us</p><h2>Why Choose <span class="gold">MC Audios?</span></h2></div>
+    <div class="why" id="whyGrid"></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal"><p class="kicker">FAQ</p><h2>Questions? We’ve <span class="gold">Got Answers.</span></h2></div>
+    <div class="faqbox" id="faqBox"></div>
+    <p style="text-align:center;color:#52525b;font-size:14px;margin-top:26px">Can’t find what you’re looking for? Message us on WhatsApp and we’ll help.</p>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:#080808">
+  <div class="wrap contact">
+    <div class="reveal">
+      <p class="kicker">Get In Touch</p>
+      <h2 style="font-size:clamp(30px,4.5vw,50px);line-height:1.12;margin-top:14px">Your Next Sound Upgrade <span class="gold">Starts Here.</span></h2>
+      <div class="rule"></div>
+      <div class="citem"><div class="ic">📍</div><div><h3>Location</h3><p>Manugur, Telangana, India</p></div></div>
+      <div class="citem"><div class="ic">📞</div><div><h3>Phone</h3><p><a href="tel:+91-XXXXXXXXXX" class="phLink">+91-XXXXXXXXXX</a></p></div></div>
+      <div class="citem"><div class="ic">💬</div><div><h3>WhatsApp</h3><p><a href="#" class="waLink" target="_blank" rel="noopener">Chat with us</a></p></div></div>
+      <div class="citem"><div class="ic">✉️</div><div><h3>Email</h3><p><a href="mailto:hello@example.com">hello@example.com</a></p></div></div>
+      <div class="citem"><div class="ic">🕐</div><div><h3>Operating Hours</h3><p>Mon–Sat: 10:00 AM – 8:00 PM <span style="color:#52525b">(confirm in Admin)</span></p></div></div>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:34px">
+        <a class="btn btn-gold" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Manugur%2C+Telangana%2C+India">📍 Get Directions</a>
+        <a class="btn btn-ghost phLink" href="tel:+91-XXXXXXXXXX">Call Now</a>
+      </div>
+      <p style="color:#52525b;font-size:13px;margin-top:22px;line-height:1.7">Contact details above are configurable placeholders — set <b style="color:#a1a1aa">MC_WHATSAPP</b> and <b style="color:#a1a1aa">MC_PHONE</b> at the top of this file, or update them in the Admin dashboard in the full version.</p>
+    </div>
+    <div class="reveal">
+      <div class="map">
+        <div style="font-size:52px">📍</div>
+        <h3 style="font-size:22px">Manugur, Telangana</h3>
+        <p style="color:var(--mut);max-width:380px;line-height:1.7;font-size:14px">Map placeholder. In the full version this embeds Google Maps. Tap below to open directions.</p>
+        <a class="btn btn-ghost" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Manugur%2C+Telangana%2C+India">Open in Google Maps →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid2">
+      <div>
+        <div class="logo" style="margin-bottom:16px"><span class="eq" style="height:20px"></span><span><span class="name"><em>MC</em> <b>AUDIOS</b></span><small>MANUGUR</small></span></div>
+        <p style="color:var(--champ);font-style:italic;margin-bottom:10px">Feel the Sound… Live the Experience…</p>
+        <p style="color:#71717a;font-size:14px;line-height:1.7;max-width:340px">Premium audio installation, servicing and repair in Manugur, Telangana. Your audio partner always.</p>
+      </div>
+      <div><h4>Quick Links</h4><ul><li><a href="#top">Home</a></li><li><a href="#services">Our Services</a></li><li><a href="#work">Our Work</a></li><li><a href="#about">About Us</a></li><li><a href="#booking">Book a Service</a></li><li><a href="#track">Track Your Service</a></li></ul></div>
+      <div><h4>Services</h4><ul><li><a href="#services">Vehicle Audio Installation</a></li><li><a href="#services">Audio Service &amp; Repair</a></li><li><a href="#services">Home Theatre Repairs</a></li><li><a href="#services">Amplifier Repairs</a></li><li><a href="#services">Auto Deck Repairs</a></li></ul></div>
+      <div><h4>Contact</h4><ul>
+        <li><a href="#contact">Manugur, Telangana, India</a></li>
+        <li><a href="tel:+91-XXXXXXXXXX" class="phLink">+91-XXXXXXXXXX</a></li>
+        <li><a class="waLink" target="_blank" rel="noopener" href="#">WhatsApp us</a></li>
+        <li><a href="mailto:hello@example.com">hello@example.com</a></li>
+        <li><a href="#contact">Mon–Sat: 10 AM – 8 PM</a></li>
+      </ul></div>
+    </div>
+    <div class="fbot">
+      <span>Designed &amp; Developed by <a href="https://thetakeoffstudio.co.in/" target="_blank" rel="noopener">The TakeOff Studio</a></span>
+      <span style="display:flex;gap:20px"><a href="#" style="color:#a1a1aa;text-decoration:none">Privacy Policy</a><a href="#" style="color:#a1a1aa;text-decoration:none">Terms &amp; Conditions</a><span>© 2026 MC Audios</span></span>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-float waLink" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" style="font-size:26px">💬</a>
+
+<nav class="mnav"><div>
+  <a href="#top"><i>🏠</i>Home</a>
+  <a href="tel:+91-XXXXXXXXXX" class="phLink"><i>📞</i>Call</a>
+  <a href="#booking" class="mid"><i>🎚️</i>Book Service</a>
+  <a href="#" class="waLink" target="_blank" rel="noopener"><i>💬</i>WhatsApp</a>
+</div></nav>
+
+<div class="lb" id="lb">
+  <button class="x" onclick="closeLb()">×</button>
+  <button class="navb" style="left:12px" onclick="stepLb(-1)">‹</button>
+  <button class="navb" style="right:12px" onclick="stepLb(1)">›</button>
+  <div style="max-width:920px;width:100%">
+    <img id="lbImg" alt="">
+    <div class="lbinfo"><span id="lbCat" style="font-size:11px;letter-spacing:.25em;color:var(--champ);text-transform:uppercase"></span>
+    <h3 id="lbTitle" style="font-size:24px;margin:6px 0 4px"></h3><p id="lbDesc" style="color:var(--mut)"></p>
+    <p id="lbCount" style="color:#52525b;font-size:12px;margin-top:8px"></p></div>
+  </div>
+</div>
+
+<script>
+const WA = window.MC_WHATSAPP, PH = window.MC_PHONE;
+const wa = m => 'https://wa.me/'+WA+'?text='+encodeURIComponent(m);
+document.querySelectorAll('.waLink').forEach(a=>a.href=wa('Hello MC Audios, I would like to enquire about your audio services.'));
+document.querySelectorAll('.phLink').forEach(a=>{ if(a.tagName==='A') a.href='tel:'+PH; if(a.textContent.includes('XXX')) a.textContent=PH; });
+
+/* Equalizers */
+function fillEq(el,count,maxH){
+  if(!el) return;
+  for(let i=0;i<count;i++){ const s=document.createElement('span');
+    const h=20+((i*37)%maxH); s.style.height=h+'%'; s.style.animationDelay=(i*0.09)+'s';
+    s.style.animationDuration=(0.7+((i*13)%50)/60)+'s'; el.appendChild(s); }
+}
+fillEq(document.querySelector('.logo .eq'),5,100);
+document.querySelectorAll('nav .eq, footer .eq').forEach(e=>{ if(!e.children.length) fillEq(e,5,100); });
+fillEq(document.getElementById('heroEq'),28,90);
+fillEq(document.getElementById('introEq'),24,85);
+document.querySelectorAll('#heroEq span').forEach((s,i)=>{s.style.width='3px';s.style.animationDelay=(i*0.06)+'s';});
+
+/* Nav scroll */
+addEventListener('scroll',()=>document.getElementById('topnav').classList.toggle('solid',scrollY>50),{passive:true});
+
+/* Services */
+const SERVICES=[
+ {num:'01',title:'Vehicle Audio Installation',head:'Transform Every Drive.',desc:'A complete in-car sound upgrade — crisp highs, deep bass and entertainment that makes every journey a pleasure.',items:['Car audio installation','Speaker upgrades','Subwoofer installation','Car stereo installation','Media receiver installation'],cta:'Enquire Now',svc:'Vehicle Audio Installation',msg:'Hello MC Audios, I am interested in your vehicle audio installation service. Could you please share more details and pricing?',img:'https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=1800&q=80&auto=format&fit=crop'},
+ {num:'02',title:'Audio Service & Repair',head:'Bring Your Sound Back to Life.',desc:'Faulty sound, distortion or a system that has gone silent? We diagnose carefully and repair professionally.',items:['Audio equipment diagnosis','Speaker repairs','Audio equipment servicing','Audio system troubleshooting'],cta:'Request a Repair',svc:'Audio Equipment Repair',msg:'Hello MC Audios, I would like to request a repair for my audio equipment. Please share the next steps.',img:'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1800&q=80&auto=format&fit=crop'},
+ {num:'03',title:'Home Theatre Repairs',head:'Bring the Cinema Home.',desc:'Restore the cinema in your living room — surround sound, clear dialogue and powerful effects, working as they should.',items:['Home theatre system repairs','Speaker repairs','Amplifier troubleshooting','Surround sound system servicing'],cta:'Book Home Theatre Service',svc:'Home Theatre Repair',msg:'Hello MC Audios, I need help with my home theatre system. Could you please share more details?',img:'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1800&q=80&auto=format&fit=crop'},
+ {num:'04',title:'Amplifier Repairs',head:'Restore the Power of Sound.',desc:'From stereo amplifiers to full 5.1 systems — we service and repair amplifiers so the power behind your music returns.',items:['Stereo amplifier repairs','2.1 channel systems','4.1 channel systems','5.1 channel systems'],cta:'Get Your Amplifier Checked',svc:'Amplifier Repair',msg:'Hello MC Audios, I would like to get my amplifier checked. Please share more details.',img:'https://images.unsplash.com/photo-1558402529-d2638a7023e9?w=1800&q=80&auto=format&fit=crop'},
+ {num:'05',title:'Auto Deck Repairs',head:'Rediscover Your Driving Playlist.',desc:'Car stereos and media receivers repaired and serviced — bring back the music, radio and connectivity you rely on.',items:['Car stereo repairs','Auto deck servicing','Media receiver repairs','Audio system troubleshooting'],cta:'Request Service',svc:'Auto Deck Repair',msg:'Hello MC Audios, I need service for my car stereo / auto deck. Could you please share more details?',img:'https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?w=1800&q=80&auto=format&fit=crop'}
+];
+document.getElementById('svcList').innerHTML = SERVICES.map((s,i)=>`
+ <div class="svc ${i%2?'flip':''} reveal">
+   <div class="imgbox"><span class="num">${s.num}</span><img loading="lazy" src="${s.img}" alt="${s.title}"></div>
+   <div class="text">
+     <p class="kicker">Service ${s.num} — ${s.title}</p>
+     <h3>${s.head}</h3><p class="desc">${s.desc}</p>
+     <ul>${s.items.map(it=>`<li><i>✓</i>${it}</li>`).join('')}</ul>
+     <div class="row">
+       <a class="btn btn-gold" href="#booking" onclick="document.getElementById('f_svc').value='${s.svc}'">${s.cta} →</a>
+       <a class="btn btn-wa" target="_blank" rel="noopener" href="${wa(s.msg)}">💬 WhatsApp</a>
+     </div>
+   </div>
+ </div>`).join('');
+
+/* Sound experience */
+const MODES={
+ Bass:{desc:'Deep, powerful low frequencies — feel the beat in your chest.',bars:[90,70,100,60,85,95,65,80,75,90,55,70]},
+ Balanced:{desc:'A refined, even soundstage for everyday listening pleasure.',bars:[50,65,55,70,60,75,58,68,52,72,60,66]},
+ Surround:{desc:'Immersive, room-filling sound that surrounds you completely.',bars:[65,80,60,90,75,85,70,95,62,88,72,82]}
+};
+let curMode='Balanced';
+function renderMode(){
+  document.getElementById('eqDemo').innerHTML = MODES[curMode].bars.map(h=>`<span style="height:${h}%"></span>`).join('');
+  document.getElementById('modeDesc').textContent = MODES[curMode].desc;
+  document.getElementById('modeBtns').innerHTML = Object.keys(MODES).map(m=>`<button class="modebtn ${m===curMode?'on':''}" onclick="curMode='${m}';renderMode()">${m==='Bass'?'🔊':m==='Surround'?'🌐':'🎚️'} ${m}</button>`).join('');
+  document.querySelector('.spk').style.animationDuration = curMode==='Bass' ? '.8s' : '1.6s';
+}
+renderMode();
+
+/* Portfolio */
+const WORK=[
+ {t:'Premium Car Audio Upgrade',d:'Placeholder — replace with a real completed project photo.',c:'Car Audio',img:'https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?w=1200&q=80&auto=format&fit=crop'},
+ {t:'Home Theatre Setup',d:'Placeholder — replace with a real completed project photo.',c:'Home Theatre',img:'https://images.unsplash.com/photo-1593784991095-a205069470b6?w=1200&q=80&auto=format&fit=crop'},
+ {t:'Amplifier Restoration',d:'Placeholder — replace with a real completed project photo.',c:'Amplifiers',img:'https://images.unsplash.com/photo-1558402529-d2638a7023e9?w=1200&q=80&auto=format&fit=crop'},
+ {t:'Car Stereo Service',d:'Placeholder — replace with a real completed project photo.',c:'Auto Decks',img:'https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?w=1200&q=80&auto=format&fit=crop'},
+ {t:'Speaker Repair Work',d:'Placeholder — replace with a real completed project photo.',c:'Repairs',img:'https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=1200&q=80&auto=format&fit=crop'},
+ {t:'Sound System Installation',d:'Placeholder — replace with a real completed project photo.',c:'Car Audio',img:'https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=1200&q=80&auto=format&fit=crop'}
+];
+const CATS=['All','Car Audio','Home Theatre','Amplifiers','Auto Decks','Repairs'];
+let curCat='All', lbIdx=0, filtered=WORK;
+function renderFilters(){
+  document.getElementById('filters').innerHTML = CATS.map(c=>`<button class="fbtn ${c===curCat?'on':''}" onclick="curCat='${c}';renderFilters();renderGrid()">${c}</button>`).join('');
+}
+function renderGrid(){
+  filtered = curCat==='All'?WORK:WORK.filter(w=>w.c===curCat);
+  document.getElementById('grid').innerHTML = filtered.length ? filtered.map((w,i)=>`
+   <div class="card" onclick="openLb(${i})"><img loading="lazy" src="${w.img}" alt="${w.t}"><span class="badge">PLACEHOLDER</span>
+   <div class="cap"><span class="cat">${w.c}</span><h3>${w.t}</h3><p>${w.d}</p></div></div>`).join('')
+   : '<p style="color:var(--mut);grid-column:1/-1;text-align:center;padding:50px 0">No projects in this category yet.</p>';
+}
+function openLb(i){ lbIdx=i; showLb(); document.getElementById('lb').classList.add('open'); }
+function showLb(){ const w=filtered[lbIdx]; document.getElementById('lbImg').src=w.img;
+  document.getElementById('lbCat').textContent=w.c+' · Placeholder';
+  document.getElementById('lbTitle').textContent=w.t;
+  document.getElementById('lbDesc').textContent=w.d;
+  document.getElementById('lbCount').textContent=(lbIdx+1)+' / '+filtered.length+' — use ‹ › or swipe'; }
+function stepLb(d){ lbIdx=(lbIdx+d+filtered.length)%filtered.length; showLb(); }
+function closeLb(){ document.getElementById('lb').classList.remove('open'); }
+document.getElementById('lb').addEventListener('click',e=>{ if(e.target.id==='lb') closeLb(); });
+let tx=null;
+document.getElementById('lb').addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+document.getElementById('lb').addEventListener('touchend',e=>{ if(tx===null)return; const dx=e.changedTouches[0].clientX-tx; if(Math.abs(dx)>40) stepLb(dx<0?1:-1); tx=null; },{passive:true});
+renderFilters(); renderGrid();
+
+/* Booking */
+const $=id=>document.getElementById(id);
+const valid10=v=>/^[6-9]\d{9}$/.test(v.trim());
+function mark(input,errId,bad){ input.classList.toggle('bad',bad); $(errId).style.display=bad?'block':'none'; return !bad; }
+$('bookForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  let ok=true;
+  ok=mark($('f_name'),'e_name',$('f_name').value.trim().length<2)&&ok;
+  ok=mark($('f_svc'),'e_svc',!$('f_svc').value)&&ok;
+  ok=mark($('f_mob'),'e_mob',!valid10($('f_mob').value))&&ok;
+  ok=mark($('f_wa'),'e_wa',!valid10($('f_wa').value))&&ok;
+  if(!ok) return;
+  const rid='MC-'+new Date().getFullYear()+'-'+Math.floor(1000+Math.random()*9000)+'-'+Math.random().toString(36).slice(2,6).toUpperCase();
+  const req={request_id:rid,name:$('f_name').value.trim(),mobile:$('f_mob').value.trim(),whatsapp:$('f_wa').value.trim(),service:$('f_svc').value,brand:$('f_brand').value,model:$('f_model').value,vehicle:$('f_vehicle').value,date:$('f_date').value,desc:$('f_desc').value,status:'Request Received'};
+  const saved=JSON.parse(localStorage.getItem('mc_preview_requests')||'[]'); saved.push(req); localStorage.setItem('mc_preview_requests',JSON.stringify(saved));
+  $('ridOut').textContent=rid;
+  $('waConfirm').href=wa('Hello MC Audios, I just submitted a service request. My Request ID is '+rid+'. Please confirm the next steps.');
+  $('bookForm').style.display='none'; $('success').classList.add('show');
+  $('t_id').value=rid; $('t_mob').value=req.mobile;
+  $('success').scrollIntoView({behavior:'smooth',block:'center'});
+});
+function prefillTrack(){ /* values already set on submit */ }
+
+/* Track */
+const FLOW=['Request Received','Under Inspection','Estimate Shared','Customer Approved','Repair in Progress','Ready for Collection','Completed'];
+function doTrack(){
+  const id=$('t_id').value.trim().toUpperCase(), mob=$('t_mob').value.trim(), out=$('trackOut');
+  const saved=JSON.parse(localStorage.getItem('mc_preview_requests')||'[]');
+  const r=saved.find(x=>x.request_id===id && x.mobile===mob);
+  if(!r){ out.innerHTML='<div style="border:1px dashed rgba(255,255,255,.2);padding:26px;text-align:center;color:var(--mut)">No request found with this ID and mobile number.<br><span style="font-size:12px;color:#52525b">Tip: submit the booking form above first (preview mode).</span></div>'; return; }
+  const step=FLOW.indexOf(r.status);
+  out.innerHTML=`
+   <div style="border:1px solid rgba(212,175,55,.35);background:#121212;padding:22px">
+     <div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px"><b style="font-family:'Space Grotesk';font-size:20px;color:var(--champ)">${r.request_id}</b><span style="background:rgba(212,175,55,.15);border:1px solid rgba(212,175,55,.45);color:var(--champ);font-size:11px;padding:6px 12px;letter-spacing:.08em">${r.status.toUpperCase()}</span></div>
+     <p style="color:var(--mut);font-size:14px;margin-top:8px">${r.service} ${r.brand||r.model?'· '+(r.brand+' '+r.model).trim():''} ${r.vehicle?'· '+r.vehicle:''}</p>
+     <div style="margin-top:26px">${FLOW.map((s,i)=>`
+       <div style="display:flex;gap:14px;align-items:flex-start">
+         <div style="display:flex;flex-direction:column;align-items:center">
+           <span style="width:26px;height:26px;border-radius:50%;flex:0 0 26px;display:grid;place-items:center;font-size:12px;border:1px solid ${i<=step?'#D4AF37':'rgba(255,255,255,.2)'};background:${i<=step?'linear-gradient(135deg,#F5D58A,#D4AF37)':'transparent'};color:${i<=step?'#000':'#71717a'}">${i<step?'✓':i+1}</span>
+           ${i<FLOW.length-1?`<span style="width:2px;height:26px;background:${i<step?'#D4AF37':'rgba(255,255,255,.15)'}"></span>`:''}
+         </div>
+         <div style="padding-bottom:16px;color:${i<=step?'#fff':'#71717a'};font-size:14px;font-weight:${i===step?'700':'400'}">${s}${i===step?' <span style="color:var(--champ);font-size:11px">← YOU ARE HERE</span>':''}</div>
+       </div>`).join('')}
+     </div>
+     <div style="display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px;font-size:14px">
+       <div style="background:rgba(255,255,255,.04);padding:14px"><span style="color:var(--champ);font-size:10px;letter-spacing:.2em">ESTIMATED COST</span><div style="margin-top:5px;color:#a1a1aa">— (shared after inspection)</div></div>
+       <div style="background:rgba(255,255,255,.04);padding:14px"><span style="color:var(--champ);font-size:10px;letter-spacing:.2em">EXPECTED COMPLETION</span><div style="margin-top:5px;color:#a1a1aa">—</div></div>
+     </div>
+     <a class="btn btn-gold" style="margin-top:20px" target="_blank" rel="noopener" href="${wa('Hello MC Audios, I would like an update on my service request '+r.request_id+'.')}">💬 Contact Business</a>
+   </div>`;
+}
+
+/* Why */
+const WHY=[
+ ['🎧','Professional Audio Services','Installation, servicing and repair — handled by specialists who understand sound.'],
+ ['🔍','Attention to Detail','Careful diagnosis first, so the real fault is fixed — not just the symptom.'],
+ ['🔀','Multiple Audio System Support','Stereo, 2.1, 4.1 and 5.1 systems, car audio, home theatre and auto decks.'],
+ ['✨','Quality-Focused Workmanship','Clean work, proper parts fitting and testing before handover.'],
+ ['🤝','Customer-Focused Service','Clear updates on WhatsApp and honest guidance on your options.'],
+ ['📅','Convenient Service Enquiries','Book online in under a minute and track your repair with your request ID.']
+];
+document.getElementById('whyGrid').innerHTML=WHY.map(w=>`<div class="w reveal"><div class="wic">${w[0]}</div><h3>${w[1]}</h3><p>${w[2]}</p></div>`).join('');
+
+/* FAQ */
+const QA=[
+ ['What types of audio equipment do you repair?','We repair car audio systems, speakers, subwoofers, media receivers, home theatre systems, amplifiers (stereo, 2.1, 4.1, 5.1) and auto decks.'],
+ ['Do you install car speakers and subwoofers?','Yes — we offer complete vehicle audio installation including speakers, subwoofers, car stereos and media receivers.'],
+ ['Do you repair home theatre systems?','Yes — home theatre system repairs, speaker repairs, amplifier troubleshooting and surround-sound system servicing are part of our services.'],
+ ['Can I get a repair cost estimate?','Yes — bring your equipment in or submit a booking request and we’ll share an estimate after inspection. Exact costs are confirmed by the business owner after diagnosis.'],
+ ['How can I book a service?','Fill out the Book a Service form above or message us on WhatsApp. Submitting a request does not confirm an appointment until we approve it.'],
+ ['How can I track my repair status?','Use the Track Your Service section with your service request ID and registered mobile number to see the current stage.'],
+ ['Where is MC Audios located?','MC Audios is located in Manugur, Telangana, India. See the Contact section for phone, WhatsApp and directions.']
+];
+document.getElementById('faqBox').innerHTML=QA.map((q,i)=>`
+ <div class="q reveal"><button onclick="toggleQ(this)"><span>${q[0]}</span><span>⌄</span></button><div class="a"><p>${q[1]}</p></div></div>`).join('');
+function toggleQ(btn){
+  const box=btn.parentElement, ans=box.querySelector('.a'), was=box.classList.contains('open');
+  document.querySelectorAll('.q.open').forEach(x=>{x.classList.remove('open');x.querySelector('.a').style.maxHeight='0px';});
+  if(!was){ box.classList.add('open'); ans.style.maxHeight=ans.scrollHeight+'px'; }
+}
+
+/* Reveal on scroll */
+const io=new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} }),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
